@@ -1,7 +1,7 @@
 on: push
 jobs:
   runjob:
-    runs-on: ununtu:latest
+    runs-on: ununtu-latest
     steps:
       - name: checkout
         uses: actions/checkout@v4
