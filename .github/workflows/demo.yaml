@@ -1,0 +1,10 @@
+on: push
+jobs:
+  runjob:
+    runs-on: ununtu:latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+      
+      - name: print message
+        run: echo "Hello Abhay! GitHub Actions chal gaya."
