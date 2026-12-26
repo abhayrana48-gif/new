@@ -41,4 +41,4 @@ jobs:
           subscription-id: ${{ secrets.SUBSCRIPTION_ID }}
       
       - name: verify
-        run: az account login
+        run: az account show
