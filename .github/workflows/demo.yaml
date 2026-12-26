@@ -34,9 +34,9 @@ jobs:
       - name: Azure Login
         uses: Azure/login@v2.3.2
         with:
-          client-id: ${{ secret.CLIENT_ID }}
-          tenant-id: ${{ secret.TENANT_ID }}
-          subscription-id: ${{ secret.SUBSCRIPTION_ID }}
+          client-id: ${{ secrets.CLIENT_ID }}
+          tenant-id: ${{ secrets.TENANT_ID }}
+          subscription-id: ${{ secrets.SUBSCRIPTION_ID }}
       
       - name: verify
         run: az account login
