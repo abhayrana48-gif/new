@@ -3,6 +3,7 @@ on: workflow_dispatch
 permissions:
   contents: read
   issues: write
+  id-token: write
 jobs:
   init_job:
     runs-on: ubuntu-latest
