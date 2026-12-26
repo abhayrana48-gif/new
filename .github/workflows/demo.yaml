@@ -29,14 +29,14 @@ jobs:
   
   terraformApply:
     runs-on: ubuntu-latest
-    needs: init_job
+    needs: manualApprover
     steps:
       - name: Azure Login
         uses: Azure/login@v2.3.2
         with:
-          client-id: ${{secret.CLIENT_ID}}
-          tenant-id: ${{secret.TENANT_ID}}
-          subscription-id: ${{secret.SUBSCRIPTION_ID}}
+          client-id: ${{ secret.CLIENT_ID }}
+          tenant-id: ${{ secret.TENANT_ID }}
+          subscription-id: ${{ secret.SUBSCRIPTION_ID }}
       
       - name: verify
         run: az account login
