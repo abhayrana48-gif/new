@@ -6,5 +6,5 @@ permissions:
   id-token: write
 jobs:
   templateJob:
-  uses: ./.github/workflows/template.yaml
-  secrets: inherit
+      uses: ./.github/workflows/template.yaml
+      secrets: inherit
